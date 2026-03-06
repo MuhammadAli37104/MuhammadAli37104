@@ -24,3 +24,4 @@ I am actively preparing for **International Research Scholarships**. My goal is 
 
 ### 📫 Connect with me:
 📧 **Email:** [alimalikif5@gmail.com](mailto:alimalikif5@gmail.com)
+🆔 **ORCID:** [0009-0004-7208-2284](https://orcid.org/0009-0004-7208-2284)
